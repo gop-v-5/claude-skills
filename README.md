@@ -1,6 +1,9 @@
 # claude-skills
 
-Skills for [Claude Code](https://claude.com/claude-code) that I built for marketing and growth work. Each folder under `skills/` is a self-contained skill: a `SKILL.md` that tells Claude when and how to use it, plus any scripts and tests it needs.
+Skills for [Claude Code](https://claude.com/claude-code) that I built for marketing and growth work. 
+I have included only few samples here.
+
+Each folder under `skills/` is a self-contained skill: a `SKILL.md` that tells Claude when and how to use it, plus any scripts and tests it needs.
 
 ## The skills
 
